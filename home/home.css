@@ -1,46 +1,89 @@
-:root{
-    --azul-escuro: rgb(#002147);
-    --preto: black;
-    --cinza:rgb(#666666);
-    --amarelo: #F2C744;
+/* Cria a faixa principal ilustrada pelo banner de automobilismo. */
+.hero { display: flex; /* Alinha a mensagem principal à esquerda. */ align-items: center; /* Centraliza o texto na altura do banner. */ min-height: clamp(300px, 34vw, 500px); /* Ajusta a altura conforme o tamanho da tela. */ padding: 48px max(24px, calc((100% - var(--largura-conteudo)) / 2)); /* Alinha o conteúdo e cria espaço interno. */ color: #fff; /* Mantém o texto legível sobre a imagem. */ background-color: #152b34; /* Fornece cor reserva enquanto a imagem carrega. */ background-image: linear-gradient(90deg, rgba(0, 0, 0, .72), rgba(0, 0, 0, .04) 82%), url('../imagens/carro de corrida.png'); /* Escurece a área textual e aplica o banner. */ background-position: center; /* Centraliza a imagem de fundo. */ background-repeat: no-repeat; /* Evita repetição da imagem. */ background-size: cover; /* Preenche a área sem deformar o banner. */ }
 
-}
-#slogan{
-    box-sizing: border-box;
-    width: 100%;
-    aspect-ratio: 39 / 10;
-    padding: 3.2%;
-    container-type: inline-size;
-    background-color: #002147;
-    background-image: linear-gradient(90deg, rgba(0, 0, 0, 0.75), transparent 75%), url("../imagens/carro de corrida.png");
-    background-position: right center;
-    background-repeat: no-repeat;
-    background-size: cover;
-    display: flex;
-    justify-content: flex-start;
-    color: white;
-}
-#slogan > div{
-    width: 100%;
-    /* Base proporcional à largura do banner; os filhos usam porcentagens. */
-    font-size: 1cqw;
-}
-.slogan-titulo{
-    margin: 0 0 1.4%;
-    font-size: 342%;
-    font-weight: 700;
-    line-height: 120%;
-}
-.slogan-titulo b{
-    color: var(--amarelo);
-}
-#ver-noticias{
-    background-color: var(--amarelo);
-    padding: 0.85% 1.7%;
-    font-size: 137%;
-    width: fit-content;
-}
-#ver-noticias a{
-    text-decoration: none;
-    color: black;
+/* Limita a largura do bloco textual do destaque. */
+.hero-conteudo { width: min(100%, var(--largura-conteudo)); /* Mantém o texto na largura de leitura do site. */ }
+
+/* Define a escala e o ritmo do título principal. */
+.hero h1 { max-width: 760px; /* Evita linhas muito longas. */ margin: 0 0 28px; /* Separa o título da chamada. */ font-size: clamp(32px, 5vw, 64px); /* Ajusta o título entre telas pequenas e grandes. */ font-weight: 800; /* Dá destaque à mensagem principal. */ line-height: 1.12; /* Mantém as linhas próximas e legíveis. */ text-transform: none; /* Preserva a escrita natural do título. */ }
+
+/* Colore as palavras de marca no título. */
+.hero h1 span { color: var(--amarelo); /* Destaca termos-chave com a cor da marca. */ }
+
+/* Estiliza o botão de entrada para as notícias. */
+.botao-destaque { display: inline-block; /* Permite aplicar área de clique ao link. */ padding: 13px 24px; /* Amplia o botão para facilitar o clique. */ border-radius: 3px; /* Suaviza os cantos do botão. */ color: #111; /* Contrasta com o fundo amarelo. */ background: var(--amarelo); /* Usa a cor de destaque da identidade visual. */ font-size: 14px; /* Define tamanho legível para o texto do botão. */ font-weight: 700; /* Dá ênfase à ação. */ text-decoration: none; /* Remove o sublinhado do link. */ text-transform: uppercase; /* Padroniza o rótulo do botão. */ }
+
+/* Dá realce ao botão quando o usuário aponta para ele. */
+.botao-destaque:hover { background: #ffda61; /* Clareia o amarelo ao passar o mouse. */ }
+
+/* Define o espaçamento da seção de notícias recentes. */
+.ultimas { padding-top: 44px; /* Separa a seção do banner. */ padding-bottom: 52px; /* Reserva espaço antes da próxima seção. */ }
+
+/* Alinha o título de seção e o atalho para todas as notícias. */
+.secao-cabecalho { display: flex; /* Mantém título e atalho na mesma linha. */ align-items: center; /* Alinha título e atalho verticalmente. */ justify-content: space-between; /* Coloca o atalho no extremo oposto do título. */ gap: 16px; /* Reserva espaço em telas menores. */ margin-bottom: 20px; /* Separa o cabeçalho dos cartões. */ border-bottom: 1px solid var(--borda); /* Desenha a linha de separação do wireframe. */ }
+
+/* Estiliza o título da seção de notícias. */
+.secao-cabecalho h2 { margin: 0 0 12px; /* Remove a margem superior e abre espaço inferior. */ font-size: 24px; /* Destaca o título da seção. */ }
+
+/* Estiliza o link de acesso a todas as matérias. */
+.secao-cabecalho a { margin-bottom: 12px; /* Alinha o link à base do título. */ color: #555; /* Mantém o atalho discreto. */ font-size: 13px; /* Define escala auxiliar para o link. */ text-decoration: none; /* Remove o sublinhado padrão. */ }
+
+/* Organiza os três cartões de notícias em colunas. */
+.cards-noticias { display: grid; /* Cria uma grade para os cartões. */ grid-template-columns: repeat(3, minmax(0, 1fr)); /* Distribui os cartões igualmente em três colunas. */ gap: 18px; /* Separa os cartões. */ }
+
+/* Formata o cartão individual de notícia. */
+.card-noticia { overflow: hidden; /* Mantém imagem e conteúdo dentro da borda arredondada. */ border: 1px solid var(--amarelo); /* Destaca os cartões com a cor da marca. */ border-radius: 4px; /* Suaviza os cantos do cartão. */ background: #fff; /* Garante fundo branco para o conteúdo. */ }
+
+/* Faz todo o conteúdo do cartão funcionar como link. */
+.card-noticia > a { display: block; /* Estende o link por todo o cartão. */ height: 100%; /* Permite que cartões de uma mesma linha tenham a mesma altura. */ color: inherit; /* Mantém as cores definidas nos elementos internos. */ text-decoration: none; /* Remove o sublinhado dos textos do cartão. */ }
+
+/* Uniformiza as imagens dos cartões. */
+.card-noticia img { display: block; /* Remove espaço de linha abaixo da imagem. */ width: 100%; /* Preenche a largura do cartão. */ height: 155px; /* Define altura uniforme para as imagens. */ object-fit: cover; /* Preenche a área sem distorcer a imagem. */ object-position: center; /* Mantém o centro da imagem visível. */ }
+
+/* Formata a etiqueta de categoria nos cartões. */
+.categoria { display: inline-block; /* Permite definir fundo e espaçamento na etiqueta. */ margin: 12px 12px 5px; /* Afasta a etiqueta das bordas e do título. */ padding: 4px 7px; /* Cria espaço dentro da etiqueta. */ color: #fff; /* Contrasta o texto com o fundo escuro. */ background: #132a3b; /* Identifica a etiqueta com azul escuro. */ font-size: 9px; /* Mantém a categoria compacta. */ font-weight: 700; /* Destaca a categoria. */ text-transform: uppercase; /* Padroniza as categorias em letras maiúsculas. */ }
+
+/* Formata os títulos dos cartões da Home. */
+.card-noticia h3 { margin: 4px 12px 8px; /* Separa o título das bordas e do resumo. */ font-size: 15px; /* Mantém título compacto e legível. */ line-height: 1.3; /* Melhora a leitura em títulos com mais de uma linha. */ }
+
+/* Formata os resumos dos cartões da Home. */
+.card-noticia p { margin: 0 12px 16px; /* Alinha o resumo e cria espaço inferior. */ color: var(--cinza); /* Diferencia o resumo do título. */ font-size: 12px; /* Define tamanho auxiliar para o resumo. */ line-height: 1.5; /* Melhora a leitura do texto. */ }
+
+/* Cria o fundo cinza claro da apresentação institucional. */
+.sobre-resumo { padding: 46px 0; /* Reserva espaço acima e abaixo da seção. */ background: #f3f4f5; /* Diferencia a seção do fundo branco da página. */ }
+
+/* Distribui texto e imagem da apresentação institucional. */
+.sobre-resumo-conteudo { display: grid; /* Organiza os dois blocos em colunas. */ grid-template-columns: 1fr minmax(240px, .8fr); /* Dá mais espaço ao texto. */ align-items: center; /* Alinha o centro do texto ao centro da imagem. */ gap: 48px; /* Separa texto e imagem. */ }
+
+/* Estiliza o título institucional. */
+.sobre-resumo h2 { margin: 0 0 16px; /* Separa o título dos parágrafos. */ font-size: 22px; /* Destaca o título da seção. */ }
+
+/* Formata os parágrafos institucionais. */
+.sobre-resumo p { max-width: 620px; /* Controla o comprimento das linhas. */ color: var(--cinza); /* Usa tom secundário para a descrição. */ font-size: 14px; /* Define tamanho confortável para leitura. */ line-height: 1.65; /* Dá espaço entre as linhas dos parágrafos. */ }
+
+/* Formata o link institucional. */
+.sobre-resumo a { display: inline-block; /* Permite adicionar espaço acima do link. */ margin-top: 6px; /* Separa o link do último parágrafo. */ color: #171717; /* Mantém contraste alto no link. */ font-size: 13px; /* Define escala auxiliar. */ font-weight: 700; /* Destaca a chamada institucional. */ }
+
+/* Ajusta a imagem da apresentação institucional. */
+.sobre-resumo-conteudo > img { width: 100%; /* Preenche a coluna da imagem. */ min-height: 220px; /* Mantém altura mínima visual. */ max-height: 300px; /* Evita que a imagem fique alta demais. */ object-fit: cover; /* Preenche o espaço sem distorcer. */ }
+
+/* Estiliza a seção final de parceiros. */
+.parceiros { padding-top: 28px; /* Separa a seção do bloco institucional. */ padding-bottom: 34px; /* Cria espaço antes do rodapé. */ text-align: center; /* Centraliza título e itens. */ }
+
+/* Formata o título pequeno da seção de parceiros. */
+.parceiros h2 { margin: 0 0 16px; /* Separa o título da lista. */ color: var(--cinza); /* Usa cor secundária discreta. */ font-size: 11px; /* Mantém o título compacto como no wireframe. */ text-transform: uppercase; /* Padroniza o título em caixa alta. */ }
+
+/* Distribui os parceiros em blocos iguais. */
+.parceiros-lista { display: grid; /* Cria a grade de parceiros. */ grid-template-columns: repeat(4, minmax(0, 1fr)); /* Distribui os parceiros igualmente. */ gap: 12px; /* Separa os itens. */ }
+
+/* Desenha a caixa discreta de cada parceiro. */
+.parceiros-lista span { padding: 12px 8px; /* Cria espaço em torno do nome. */ border: 1px dashed var(--borda); /* Usa uma borda leve conforme o wireframe. */ color: #777; /* Mantém os nomes discretos. */ font-size: 10px; /* Define tamanho auxiliar. */ font-weight: 700; /* Mantém leitura clara em tamanho pequeno. */ text-transform: uppercase; /* Padroniza os nomes. */ }
+
+/* Ajusta a Home para telas estreitas. */
+@media (max-width: 700px) { /* Ativa os ajustes quando há pouco espaço horizontal. */
+    .hero { min-height: 330px; /* Preserva uma área visual suficiente em celular. */ padding: 38px 24px; /* Reduz o espaço interno lateral. */ background-position: 60% center; /* Mantém o carro mais visível no recorte mobile. */ }
+    .cards-noticias { grid-template-columns: 1fr; /* Empilha os cartões em uma coluna. */ }
+    .card-noticia img { height: 190px; /* Aumenta a imagem quando o cartão ocupa toda a largura. */ }
+    .sobre-resumo-conteudo { grid-template-columns: 1fr; /* Empilha texto e imagem. */ gap: 22px; /* Reduz o espaço entre os blocos. */ }
+    .parceiros-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); /* Exibe parceiros em duas colunas. */ }
 }

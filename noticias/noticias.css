@@ -1,0 +1,103 @@
+/* Reserva espaçamento vertical para a página de notícias. */
+.noticias { padding-top: 34px; /* Afasta o título da barra de navegação. */ padding-bottom: 48px; /* Reserva espaço antes do rodapé. */ }
+
+/* Alinha o título da página e as categorias de filtro. */
+.noticias-cabecalho { display: flex; /* Coloca título e filtros na mesma linha. */ align-items: center; /* Alinha os itens verticalmente. */ justify-content: space-between; /* Posiciona filtros ao lado oposto do título. */ gap: 20px; /* Evita que título e filtros encostem. */ margin-bottom: 22px; /* Separa o cabeçalho da lista de matérias. */ }
+
+/* Define o destaque visual do título da página. */
+.noticias-cabecalho h1 { margin: 0; /* Remove margens padrão do título. */ font-size: 30px; /* Destaca o título principal. */ }
+
+/* Organiza as categorias em uma linha adaptável. */
+.filtros { display: flex; /* Coloca os filtros lado a lado. */ align-items: center; /* Alinha os filtros verticalmente. */ flex-wrap: wrap; /* Permite quebra em telas estreitas. */ gap: 7px; /* Separa os botões de categoria. */ }
+
+/* Estiliza cada atalho de categoria. */
+.filtro { padding: 7px 11px; /* Cria área clicável e espaço interno. */ border: 1px solid var(--borda); /* Delimita cada filtro com borda sutil. */ border-radius: 20px; /* Dá formato de cápsula aos filtros. */ color: #666; /* Mantém filtros não selecionados discretos. */ font-size: 11px; /* Usa tamanho auxiliar nos filtros. */ text-decoration: none; /* Remove sublinhado do link. */ }
+
+/* Destaca o filtro atual. */
+.filtro.ativo, .filtro:hover { border-color: var(--amarelo); /* Realça a borda do filtro ativo ou sob o mouse. */ color: #171717; /* Mantém o texto do filtro em alto contraste. */ background: var(--amarelo); /* Preenche o filtro ativo com amarelo. */ }
+
+/* Define a composição entre matérias e barra lateral. */
+.noticias-layout { display: grid; /* Cria as colunas principais da página. */ grid-template-columns: minmax(0, 1fr) 250px; /* Reserva uma coluna menor para as matérias populares. */ align-items: start; /* Alinha as duas colunas pelo topo. */ gap: 24px; /* Separa lista e barra lateral. */ }
+
+/* Permite que a lista use toda a largura disponível da sua coluna. */
+.lista-noticias { min-width: 0; /* Evita que títulos largos estourem a grade. */ }
+
+/* Compõe a matéria principal em duas áreas. */
+.noticia-destaque { display: grid; /* Organiza imagem e texto lado a lado. */ grid-template-columns: 1fr 1fr; /* Divide a área igualmente entre imagem e descrição. */ overflow: hidden; /* Mantém os conteúdos dentro da borda do cartão. */ min-height: 255px; /* Dá destaque visual à primeira matéria. */ border: 1px solid var(--borda); /* Desenha o contorno da matéria principal. */ border-radius: 4px; /* Suaviza os cantos do destaque. */ background: #f4f5f6; /* Diferencia o destaque do fundo da página. */ }
+
+/* Ajusta a imagem da matéria principal. */
+.noticia-destaque > img { width: 100%; /* Preenche a metade do cartão. */ height: 100%; /* Acompanha a altura do cartão. */ min-height: 255px; /* Preserva a altura mínima da imagem. */ object-fit: cover; /* Preenche o espaço sem deformar a imagem. */ }
+
+/* Organiza o texto da matéria principal. */
+.noticia-destaque-texto { align-self: center; /* Centraliza o texto na altura do cartão. */ padding: 24px; /* Cria respiro ao redor dos textos. */ }
+
+/* Ajusta a etiqueta de categoria no destaque. */
+.noticia-destaque .categoria { margin: 0 0 10px; /* Alinha a etiqueta ao texto do destaque. */ }
+
+/* Formata o título da matéria principal. */
+.noticia-destaque h2 { margin: 0 0 10px; /* Separa o título da descrição. */ font-size: clamp(19px, 2vw, 25px); /* Adapta o tamanho ao espaço disponível. */ line-height: 1.15; /* Mantém o título compacto e legível. */ }
+
+/* Formata o resumo da matéria principal. */
+.noticia-destaque p { margin: 0 0 12px; /* Reserva espaço antes da autoria. */ color: var(--cinza); /* Diferencia o resumo do título. */ font-size: 12px; /* Mantém o resumo em tamanho auxiliar. */ line-height: 1.5; /* Facilita a leitura do texto. */ }
+
+/* Formata a autoria e data da matéria principal. */
+.noticia-destaque small { color: #777; /* Usa tom secundário para os metadados. */ font-size: 10px; /* Mantém os metadados discretos. */ }
+
+/* Distribui as matérias menores em duas colunas. */
+.grade-noticias { display: grid; /* Cria uma grade para as matérias secundárias. */ grid-template-columns: repeat(2, minmax(0, 1fr)); /* Exibe dois cartões por linha. */ gap: 14px; /* Separa os cartões. */ margin-top: 14px; /* Afasta os cartões do destaque. */ }
+
+/* Substitui o espaçamento de cartões herdado para o layout de notícias. */
+.grade-noticias .card-noticia .categoria { margin: 10px 10px 3px; /* Alinha a etiqueta ao conteúdo do cartão. */ }
+
+/* Ajusta imagens dos cartões da listagem. */
+.grade-noticias .card-noticia img { height: 120px; /* Mantém imagens compactas na grade de notícias. */ }
+
+/* Formata os títulos dos cartões de notícias. */
+.grade-noticias .card-noticia h2 { margin: 3px 10px 8px; /* Alinha título e etiqueta às bordas internas. */ font-size: 13px; /* Define escala apropriada ao cartão menor. */ line-height: 1.25; /* Melhora leitura de títulos em várias linhas. */ }
+
+/* Formata datas nos cartões secundários. */
+.grade-noticias .card-noticia time { display: block; /* Coloca a data em linha própria. */ margin: 0 10px 11px; /* Alinha a data e reserva espaço inferior. */ color: #777; /* Usa tom auxiliar nos metadados. */ font-size: 9px; /* Mantém a data discreta. */ }
+
+/* Desenha a caixa lateral de matérias populares. */
+.mais-lidas { padding: 14px; /* Cria espaço interno ao redor da lista. */ border: 1px solid var(--borda); /* Separa visualmente a barra lateral. */ border-radius: 4px; /* Suaviza os cantos do bloco lateral. */ }
+
+/* Formata o título da barra de matérias populares. */
+.mais-lidas h2 { margin: 0 0 12px; /* Separa o título da lista. */ padding-left: 9px; /* Reserva espaço para o traço amarelo decorativo. */ border-left: 3px solid var(--amarelo); /* Reproduz o detalhe de destaque do wireframe. */ font-size: 15px; /* Destaca o nome da seção lateral. */ }
+
+/* Remove os marcadores padrão e organiza a lista. */
+.mais-lidas ol { display: grid; /* Mantém espaçamento regular entre as linhas. */ gap: 10px; /* Separa os itens mais lidos. */ margin: 0; /* Remove margem padrão da lista. */ padding: 0; /* Remove recuo padrão da lista. */ list-style: none; /* Substitui marcadores por números em caixas. */ }
+
+/* Alinha número e texto de cada matéria popular. */
+.mais-lidas li a { display: grid; /* Organiza número e título em colunas. */ grid-template-columns: 25px minmax(0, 1fr); /* Reserva espaço para o indicador numérico. */ align-items: start; /* Alinha o texto pelo topo do número. */ gap: 8px; /* Separa número e título. */ color: inherit; /* Mantém a cor do texto do site. */ text-decoration: none; /* Remove o sublinhado dos links. */ }
+
+/* Formata o indicador numérico da lista popular. */
+.mais-lidas li span { display: grid; /* Permite centralizar o número na caixa. */ place-items: center; /* Centraliza o número horizontal e verticalmente. */ width: 25px; /* Define a largura do indicador. */ height: 27px; /* Define a altura do indicador. */ color: #fff; /* Contrasta o número com o fundo escuro. */ background: #102b3e; /* Destaca a caixa de numeração. */ font-size: 11px; /* Define o tamanho do número. */ font-weight: 700; /* Reforça a leitura do número. */ }
+
+/* Formata os títulos das matérias mais lidas. */
+.mais-lidas li b { display: -webkit-box; /* Habilita corte de texto em múltiplas linhas. */ overflow: hidden; /* Oculta o texto além do limite. */ -webkit-box-orient: vertical; /* Define o eixo vertical para o corte. */ -webkit-line-clamp: 2; /* Limita a exibição a duas linhas. */ font-size: 11px; /* Mantém o título compacto. */ line-height: 1.35; /* Controla o espaço entre linhas. */ }
+
+/* Centraliza os controles visuais de página. */
+.paginacao { display: flex; /* Alinha os botões de paginação na horizontal. */ align-items: center; /* Alinha os botões verticalmente. */ justify-content: center; /* Centraliza a sequência de botões. */ flex-wrap: wrap; /* Permite quebra em telas pequenas. */ gap: 5px; /* Separa os botões. */ margin-top: 22px; /* Afasta a paginação dos cartões. */ }
+
+/* Estiliza os links de paginação. */
+.paginacao a { padding: 7px 9px; /* Cria área clicável para cada controle. */ border: 1px solid var(--borda); /* Delimita visualmente os controles. */ border-radius: 3px; /* Suaviza os cantos dos controles. */ color: #666; /* Mantém botões secundários discretos. */ font-size: 10px; /* Usa texto compacto na paginação. */ text-decoration: none; /* Remove o sublinhado padrão. */ }
+
+/* Destaca a página atual da lista. */
+.paginacao .pagina-ativa { border-color: #102b3e; /* Alinha a borda à cor da identidade editorial. */ color: #fff; /* Contrasta o número com o fundo escuro. */ background: #102b3e; /* Marca claramente a página atual. */ }
+
+/* Adapta a listagem para telas pequenas. */
+@media (max-width: 850px) { /* Ativa os ajustes quando o espaço lateral diminui. */
+    .noticias-layout { grid-template-columns: minmax(0, 1fr) 210px; /* Reduz a largura da coluna lateral. */ gap: 16px; /* Reduz o espaço entre colunas. */ }
+    .noticia-destaque { grid-template-columns: 1fr; /* Empilha imagem e texto no destaque. */ }
+    .noticia-destaque > img { height: 220px; /* Define altura previsível para a imagem empilhada. */ min-height: 0; /* Remove a altura mínima do layout lado a lado. */ }
+}
+
+/* Empilha a barra lateral e as matérias em telas de celular. */
+@media (max-width: 650px) { /* Ativa o layout de uma coluna em celulares. */
+    .noticias { padding-top: 24px; /* Reduz o espaço superior em telas pequenas. */ }
+    .noticias-cabecalho { align-items: flex-start; /* Alinha filtros e título pelo topo. */ flex-direction: column; /* Coloca filtros abaixo do título. */ gap: 12px; /* Separa o título dos filtros. */ }
+    .noticias-cabecalho h1 { font-size: 26px; /* Reduz o título para telas menores. */ }
+    .noticias-layout { grid-template-columns: 1fr; /* Usa uma coluna para a página. */ }
+    .grade-noticias { grid-template-columns: 1fr; /* Empilha cartões em uma coluna. */ }
+    .grade-noticias .card-noticia img { height: 180px; /* Aumenta as imagens dos cartões em tela estreita. */ }
+}

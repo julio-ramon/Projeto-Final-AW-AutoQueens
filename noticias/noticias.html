@@ -1,61 +1,138 @@
-<!DOCTYPE html>
-<html lang="pt-br">
-<head>
-    <link rel="stylesheet" href="../DisignSistem.css">
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Notícias</title>
-</head>
-<body>
-    <nav>
-        <div class="logo"><img src="../imagens/Autoqueens_capacete_logo_fundo_amarelo.png" alt="logo"><p class="titulo-branco"><b>AutoQueens</b></p></div> 
-        <div class="titulo-nav">
-            <a class="titulo-branco" href="../home/home.html">Home</a>
-            <a class="titulo-amarelo" href="../noticias/noticias.html" aria-current="page">Noticias</a>
-            <a class="titulo-branco" href="../ranking/ranking.html">Ranking</a>
-            <a class="titulo-branco" href="../sobre/sobre.html">Sobre</a>
-            <a class="titulo-branco" href="../contatos/contatos.html">Contato</a>
-        </div>
-        <div class="inscreva-se">inscreva-se</div>
-    </nav>
-    <footer class="rodape">
-        <div class="rodape-conteudo">
-            <div class="rodape-marca">
-                <h2>AUTOQUEENS</h2>
-                <p>O principal hub de notícias, opiniões e análises sobre o automobilismo mundial e latino-americano.</p>
-            </div>
-            <div class="rodape-coluna">
-                <h3>Categorias</h3>
-                <ul>
-                    <li>Fórmula 1</li>
-                    <li>MotoGP</li>
-                    <li>Nascar Brasil</li>
-                </ul>
-            </div>
-            <div class="rodape-coluna">
-                <h3>Institucional</h3>
-                <ul>
-                    <li>Sobre Nós</li>
-                    <li>Parceiros</li>
-                    <li>Contato</li>
-                </ul>
-            </div>
-            <div class="rodape-coluna">
-                <h3>Contato</h3>
-                <ul>
-                    <li>contato@autoqueens.com.br</li>
-                    <li class="rodape-instagram">
-                        <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
-                            <rect x="3" y="3" width="18" height="18" rx="5"/>
-                            <circle cx="12" cy="12" r="4"/>
-                            <circle cx="17.5" cy="6.5" r="1" fill="currentColor" stroke="none"/>
-                        </svg>
-                        @autoqueensoficial
-                    </li>
-                </ul>
-            </div>
-        </div>
-        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.</div>
-    </footer>
-</body>
-</html>
+<!DOCTYPE html> <!-- Declara que este documento usa HTML5. -->
+<html lang="pt-BR"> <!-- Define o idioma principal da página como português brasileiro. -->
+<head> <!-- Inicia a área de metadados e recursos. -->
+    <meta charset="UTF-8"> <!-- Habilita acentos e caracteres especiais. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta o layout a celulares e tablets. -->
+    <meta name="description" content="Acompanhe as últimas notícias de Fórmula 1, MotoGP e Nascar Brasil."> <!-- Resume o conteúdo para mecanismos de busca. -->
+    <link rel="stylesheet" href="../DisignSistem.css"> <!-- Carrega os componentes visuais compartilhados do site. -->
+    <link rel="stylesheet" href="noticias.css"> <!-- Carrega o layout específico da página de notícias. -->
+    <title>Autoqueens | Notícias</title> <!-- Define o texto da aba do navegador. -->
+</head> <!-- Encerra os metadados da página. -->
+<body> <!-- Inicia o conteúdo visível da página. -->
+    <nav aria-label="Navegação principal"> <!-- Cria a barra principal de navegação do site. -->
+        <a class="logo" href="../home/home.html" aria-label="Autoqueens, página inicial"> <!-- Torna a marca um atalho para a página inicial. -->
+            <img src="../imagens/Autoqueens_capacete_logo_fundo_amarelo.png" alt=""> <!-- Exibe o símbolo da marca sem duplicar o nome para leitores de tela. -->
+            <span class="titulo-branco"><b>AUTOQUEENS</b></span> <!-- Exibe o nome da marca. -->
+        </a> <!-- Encerra o link da marca. -->
+        <div class="titulo-nav"> <!-- Agrupa os links das páginas. -->
+            <a class="titulo-branco" href="../home/home.html">Home</a> <!-- Leva à página inicial. -->
+            <a class="titulo-amarelo" href="noticias.html" aria-current="page">Notícias</a> <!-- Marca a página de notícias como selecionada. -->
+            <a class="titulo-branco" href="../sobre/sobre.html">Sobre</a> <!-- Leva à página institucional. -->
+            <a class="titulo-branco" href="../contatos/contatos.html">Contato</a> <!-- Leva à página de contato. -->
+        </div> <!-- Encerra os links de navegação. -->
+        <a class="inscreva-se" href="../contatos/contatos.html">Inscreva-se</a> <!-- Direciona a chamada de inscrição para contato. -->
+    </nav> <!-- Encerra a navegação principal. -->
+    <main class="noticias container"> <!-- Agrupa o conteúdo principal em uma área centralizada. -->
+        <div class="noticias-cabecalho"> <!-- Alinha título e filtros da página. -->
+            <h1>Notícias</h1> <!-- Apresenta o título da página. -->
+            <div class="filtros" aria-label="Categorias de notícias"> <!-- Exibe categorias como atalhos para matérias. -->
+                <a class="filtro ativo" href="#todas">Todas</a> <!-- Leva ao início da lista completa. -->
+                <a class="filtro" href="#formula-1">Fórmula 1</a> <!-- Leva à primeira matéria de Fórmula 1. -->
+                <a class="filtro" href="#motogp">MotoGP</a> <!-- Leva à primeira matéria de MotoGP. -->
+                <a class="filtro" href="#nascar-brasil">Nascar Brasil</a> <!-- Leva à matéria de Nascar Brasil. -->
+            </div> <!-- Encerra os filtros de categoria. -->
+        </div> <!-- Encerra o cabeçalho da página. -->
+        <div class="noticias-layout" id="todas"> <!-- Divide a matéria principal, grade e lista lateral. -->
+            <section class="lista-noticias" aria-label="Lista de notícias"> <!-- Agrupa as matérias disponíveis. -->
+                <article class="noticia-destaque" id="formula-1"> <!-- Destaca a matéria principal de Fórmula 1. -->
+                    <img src="../imagens/carro de corrida.png" alt="Carro de corrida em alta velocidade na pista"> <!-- Exibe a imagem local disponível para a matéria principal. -->
+                    <div class="noticia-destaque-texto"> <!-- Agrupa categoria, título e detalhes da matéria principal. -->
+                        <span class="categoria">Fórmula 1</span> <!-- Identifica a categoria da matéria. -->
+                        <h2>Revolução silenciosa: a corrida pelo novo regulamento de motores em 2026</h2> <!-- Apresenta o título principal das notícias. -->
+                        <p>Equipes de engenharia correm contra o relógio nos laboratórios para otimizar a eficiência dos blocos de potência para o próximo ciclo de regras da FIA.</p> <!-- Resume o conteúdo da matéria principal. -->
+                        <small>Por Camila Mendes · 15 de outubro, 2025</small> <!-- Apresenta autoria e data da publicação. -->
+                    </div> <!-- Encerra o texto da matéria principal. -->
+                </article> <!-- Encerra a matéria principal. -->
+                <div class="grade-noticias"> <!-- Organiza as outras matérias em cartões. -->
+                    <article class="card-noticia" id="motogp"> <!-- Inicia a matéria de MotoGP. -->
+                        <a href="#motogp"> <!-- Mantém o cartão navegável para sua própria matéria. -->
+                            <img src="../imagens/carro de corrida.png" alt="Carro de corrida em uma pista iluminada"> <!-- Usa a imagem local como ilustração disponível. -->
+                            <span class="categoria">MotoGP</span> <!-- Identifica a categoria da notícia. -->
+                            <h2>Marc Márquez fala sobre adaptação difícil à nova aerodinâmica</h2> <!-- Apresenta o título da notícia. -->
+                            <time datetime="2025-10-14">14 Out 2025</time> <!-- Exibe a data em formato legível e semântico. -->
+                        </a> <!-- Encerra o link do cartão. -->
+                    </article> <!-- Encerra o cartão de MotoGP. -->
+                    <article class="card-noticia"> <!-- Inicia uma matéria sobre Fórmula 1. -->
+                        <a href="#formula-1"> <!-- Permite navegar para a matéria principal da categoria. -->
+                            <img src="../imagens/carro de corrida.png" alt="Carro de corrida em uma curva"> <!-- Exibe imagem local como apoio visual. -->
+                            <span class="categoria">Fórmula 1</span> <!-- Identifica a categoria da notícia. -->
+                            <h2>Pirelli elogia desempenho dos pneus protótipos para 2026</h2> <!-- Apresenta o título da notícia. -->
+                            <time datetime="2025-10-13">13 Out 2025</time> <!-- Exibe a data em formato legível e semântico. -->
+                        </a> <!-- Encerra o link do cartão. -->
+                    </article> <!-- Encerra o cartão de Fórmula 1. -->
+                    <article class="card-noticia" id="nascar-brasil"> <!-- Inicia uma matéria sobre Nascar Brasil. -->
+                        <a href="#nascar-brasil"> <!-- Mantém o cartão navegável para sua própria matéria. -->
+                            <img src="../imagens/carro de corrida.png" alt="Carro de corrida em uma reta"> <!-- Exibe a imagem de corrida disponível. -->
+                            <span class="categoria">Nascar Brasil</span> <!-- Identifica a categoria da notícia. -->
+                            <h2>Destaques dos testes oficiais de intertemporada em Cascavel</h2> <!-- Apresenta o título da notícia. -->
+                            <time datetime="2025-10-13">13 Out 2025</time> <!-- Exibe a data em formato legível e semântico. -->
+                        </a> <!-- Encerra o link do cartão. -->
+                    </article> <!-- Encerra o cartão de Nascar Brasil. -->
+                    <article class="card-noticia"> <!-- Inicia outra matéria de MotoGP. -->
+                        <a href="#motogp"> <!-- Leva à primeira matéria relacionada à categoria. -->
+                            <img src="../imagens/carro de corrida.png" alt="Equipe trabalhando em um carro de corrida"> <!-- Usa imagem local disponível para ilustrar a notícia. -->
+                            <span class="categoria">MotoGP</span> <!-- Identifica a categoria da notícia. -->
+                            <h2>Quartararō foca no desenvolvimento de chassi para GP da Ásia</h2> <!-- Apresenta o título da notícia. -->
+                            <time datetime="2025-10-12">12 Out 2025</time> <!-- Exibe a data em formato legível e semântico. -->
+                        </a> <!-- Encerra o link do cartão. -->
+                    </article> <!-- Encerra o cartão de MotoGP. -->
+                    <article class="card-noticia"> <!-- Inicia uma matéria sobre Fórmula 1. -->
+                        <a href="#formula-1"> <!-- Leva à matéria relacionada à categoria. -->
+                            <img src="../imagens/carro de corrida.png" alt="Carro de corrida na pista durante uma competição"> <!-- Exibe a imagem disponível. -->
+                            <span class="categoria">Fórmula 1</span> <!-- Identifica a categoria da notícia. -->
+                            <h2>Ferrari foca em ritmo de corrida para conter avanço da McLaren</h2> <!-- Apresenta o título da notícia. -->
+                            <time datetime="2025-10-11">11 Out 2025</time> <!-- Exibe a data em formato legível e semântico. -->
+                        </a> <!-- Encerra o link do cartão. -->
+                    </article> <!-- Encerra o cartão de Fórmula 1. -->
+                    <article class="card-noticia"> <!-- Inicia outra matéria de Nascar Brasil. -->
+                        <a href="#nascar-brasil"> <!-- Leva à matéria relacionada à categoria. -->
+                            <img src="../imagens/carro de corrida.png" alt="Carros alinhados em uma pista de corrida"> <!-- Exibe a imagem local disponível. -->
+                            <span class="categoria">Nascar Brasil</span> <!-- Identifica a categoria da notícia. -->
+                            <h2>Classificação geral atualizada antes da rodada decisiva</h2> <!-- Apresenta o título da notícia. -->
+                            <time datetime="2025-10-10">10 Out 2025</time> <!-- Exibe a data em formato legível e semântico. -->
+                        </a> <!-- Encerra o link do cartão. -->
+                    </article> <!-- Encerra o cartão de Nascar Brasil. -->
+                </div> <!-- Encerra a grade de matérias. -->
+                <nav class="paginacao" aria-label="Paginação das notícias"> <!-- Apresenta controles visuais de paginação. -->
+                    <a href="#todas" aria-label="Página anterior">Anterior</a> <!-- Exibe o controle de página anterior. -->
+                    <a class="pagina-ativa" href="#todas" aria-current="page">1</a> <!-- Marca a página atual. -->
+                    <a href="#todas">2</a> <!-- Exibe o atalho visual para a segunda página. -->
+                    <a href="#todas">3</a> <!-- Exibe o atalho visual para a terceira página. -->
+                    <a href="#todas" aria-label="Próxima página">Próximo</a> <!-- Exibe o controle de próxima página. -->
+                </nav> <!-- Encerra os controles de paginação. -->
+            </section> <!-- Encerra a lista de matérias. -->
+            <aside class="mais-lidas" aria-labelledby="mais-lidas-titulo"> <!-- Cria a coluna lateral de matérias populares. -->
+                <h2 id="mais-lidas-titulo">Mais lidas</h2> <!-- Nomeia a lista de matérias populares. -->
+                <ol> <!-- Numera as matérias mais lidas. -->
+                    <li><a href="#formula-1"><span>1</span><b>Verstappen rebate críticas sobre estilo agressivo em pista</b></a></li> <!-- Exibe a matéria mais lida. -->
+                    <li><a href="#formula-1"><span>2</span><b>Acidente cinematográfico na larga da paralela corrido...</b></a></li> <!-- Exibe a segunda matéria mais lida. -->
+                    <li><a href="#motogp"><span>3</span><b>MotoGP: Ducati decide substituto oficial para o GP...</b></a></li> <!-- Exibe a terceira matéria mais lida. -->
+                    <li><a href="#formula-1"><span>4</span><b>Grid técnico: como funcionam as novas chicanes...</b></a></li> <!-- Exibe a quarta matéria mais lida. -->
+                    <li><a href="#nascar-brasil"><span>5</span><b>Análise detalhada: os salários revelados dos pilotos</b></a></li> <!-- Exibe a quinta matéria mais lida. -->
+                </ol> <!-- Encerra a lista numerada de matérias populares. -->
+            </aside> <!-- Encerra a coluna lateral. -->
+        </div> <!-- Encerra a composição da área de notícias. -->
+    </main> <!-- Encerra o conteúdo principal. -->
+    <footer class="rodape"> <!-- Cria o rodapé compartilhado da página. -->
+        <div class="rodape-conteudo"> <!-- Organiza marca e links institucionais em colunas. -->
+            <div class="rodape-marca"> <!-- Apresenta a marca e sua descrição. -->
+                <h2>AUTOQUEENS</h2> <!-- Exibe o nome da marca no rodapé. -->
+                <p>O principal hub de notícias, opiniões e análises sobre o automobilismo mundial e latino-americano.</p> <!-- Resume a atuação editorial do site. -->
+            </div> <!-- Encerra a área da marca. -->
+            <div class="rodape-coluna"> <!-- Lista as categorias do site. -->
+                <h3>Categorias</h3> <!-- Identifica a coluna de categorias. -->
+                <ul><li>Fórmula 1</li><li>MotoGP</li><li>Nascar Brasil</li></ul> <!-- Exibe as categorias editoriais. -->
+            </div> <!-- Encerra a coluna de categorias. -->
+            <div class="rodape-coluna"> <!-- Lista atalhos institucionais. -->
+                <h3>Institucional</h3> <!-- Identifica a coluna institucional. -->
+                <ul><li><a href="../sobre/sobre.html">Sobre Nós</a></li><li>Parceiros</li><li><a href="../contatos/contatos.html">Contato</a></li></ul> <!-- Exibe links institucionais úteis. -->
+            </div> <!-- Encerra a coluna institucional. -->
+            <div class="rodape-coluna"> <!-- Exibe formas de contato. -->
+                <h3>Contato</h3> <!-- Identifica a coluna de contato. -->
+                <ul><li>contato@autoqueens.com.br</li><li>@autoqueensoficial</li></ul> <!-- Exibe e-mail e perfil social da marca. -->
+            </div> <!-- Encerra a coluna de contato. -->
+        </div> <!-- Encerra as colunas do rodapé. -->
+        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.</div> <!-- Informa os direitos autorais do site. -->
+    </footer> <!-- Encerra o rodapé. -->
+</body> <!-- Encerra o conteúdo visível. -->
+</html> <!-- Encerra o documento HTML. -->
