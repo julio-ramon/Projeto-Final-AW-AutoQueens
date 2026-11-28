@@ -1,107 +1,108 @@
-<!DOCTYPE html> <!-- Declara que este documento usa HTML5. -->
-<html lang="pt-BR"> <!-- Informa aos navegadores e leitores de tela que a página está em português. -->
-<head> <!-- Inicia os metadados e recursos da página. -->
-    <meta charset="UTF-8"> <!-- Permite exibir corretamente acentos e caracteres especiais. -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0"> <!-- Adapta a página à largura de celulares e tablets. -->
-    <meta name="description" content="Notícias, análises e histórias do automobilismo na Autoqueens."> <!-- Resume o conteúdo para mecanismos de busca. -->
-    <link rel="stylesheet" href="../DisignSistem.css"> <!-- Carrega os estilos compartilhados do site. -->
-    <link rel="stylesheet" href="home.css"> <!-- Carrega os estilos específicos da página inicial. -->
-    <title>Autoqueens | Home</title> <!-- Define o título exibido na aba do navegador. -->
-</head> <!-- Encerra os metadados da página. -->
-<body> <!-- Inicia o conteúdo visível da página. -->
-    <nav aria-label="Navegação principal"> <!-- Cria a barra principal de navegação do site. -->
-        <a class="logo" href="home.html" aria-label="Autoqueens, página inicial"> <!-- Torna a marca um atalho para a página inicial. -->
-            <img src="../imagens/Autoqueens_capacete_logo_fundo_amarelo.png" alt=""> <!-- Exibe o símbolo da marca sem repetir seu nome para leitores de tela. -->
-            <span class="titulo-branco"><b>AUTOQUEENS</b></span> <!-- Exibe o nome da marca na navegação. -->
-        </a> <!-- Encerra o link da marca. -->
-        <div class="titulo-nav"> <!-- Agrupa os links das páginas do site. -->
-            <a class="titulo-amarelo" href="home.html" aria-current="page">Home</a> <!-- Indica que esta página está selecionada. -->
-            <a class="titulo-branco" href="../noticias/noticias.html">Notícias</a> <!-- Leva à página de notícias. -->
-            <a class="titulo-branco" href="../sobre/sobre.html">Sobre</a> <!-- Leva à página institucional. -->
-            <a class="titulo-branco" href="../contatos/contatos.html">Contato</a> <!-- Leva à página de contato. -->
-        </div> <!-- Encerra os links da navegação. -->
-        <a class="inscreva-se" href="../contatos/contatos.html">Inscreva-se</a> <!-- Direciona o botão de inscrição para contato. -->
-    </nav> <!-- Encerra a navegação principal. -->
-    <main> <!-- Agrupa o conteúdo principal da página inicial. -->
-        <section class="hero" aria-labelledby="hero-titulo"> <!-- Apresenta o destaque visual da Autoqueens. -->
-            <div class="hero-conteudo"> <!-- Limita o conteúdo textual do destaque. -->
-                <h1 id="hero-titulo">Somos a <span>velocidade</span><br>somos <span>Autoqueens</span><br>seu site de <span>automobilismo</span></h1> <!-- Apresenta a mensagem principal do site. -->
-                <a class="botao-destaque" href="../noticias/noticias.html">Ver notícias</a> <!-- Leva o visitante à lista completa de notícias. -->
-            </div> <!-- Encerra o texto e a chamada do destaque. -->
-        </section> <!-- Encerra o destaque da página inicial. -->
-        <section class="ultimas container" aria-labelledby="ultimas-titulo"> <!-- Mostra uma seleção de notícias recentes. -->
-            <div class="secao-cabecalho"> <!-- Alinha título da seção e atalho para notícias. -->
-                <h2 id="ultimas-titulo">Últimas notícias</h2> <!-- Nomeia a seção de matérias recentes. -->
-                <a href="../noticias/noticias.html">Ver todas</a> <!-- Oferece acesso à página completa de notícias. -->
-            </div> <!-- Encerra o cabeçalho da seção. -->
-            <div class="cards-noticias"> <!-- Organiza as matérias em cartões. -->
-                <article class="card-noticia"> <!-- Inicia o cartão da matéria sobre Fórmula 1. -->
-                    <a href="../noticias/noticias.html#gp-sao-paulo"> <!-- Abre a matéria correspondente na página de notícias. -->
-                        <img src="../imagens/carro de corrida.png" alt="Carro de corrida em uma pista iluminada"> <!-- Usa o banner local como imagem ilustrativa disponível. -->
-                        <span class="categoria">Fórmula 1</span> <!-- Identifica a categoria da matéria. -->
-                        <h3>GP de São Paulo: as expectativas para a corrida e as surpresas mecânicas</h3> <!-- Exibe o título da matéria em destaque. -->
-                        <p>Uma análise do que pode mudar o fim de semana de velocidade em Interlagos.</p> <!-- Resume o assunto da matéria. -->
-                    </a> <!-- Encerra o link do cartão. -->
-                </article> <!-- Encerra o cartão da primeira matéria. -->
-                <article class="card-noticia"> <!-- Inicia o cartão da matéria sobre MotoGP. -->
-                    <a href="../noticias/noticias.html#motogp"> <!-- Abre a matéria correspondente na página de notícias. -->
-                        <img src="../imagens/carro de corrida.png" alt="Carro de corrida em alta velocidade"> <!-- Mantém a apresentação visual consistente usando a imagem local. -->
-                        <span class="categoria">MotoGP</span> <!-- Identifica a categoria da matéria. -->
-                        <h3>Disputa pelo título mundial esquenta para as próximas etapas</h3> <!-- Exibe o título da segunda matéria. -->
-                        <p>Os pilotos chegam à reta decisiva com diferenças cada vez menores.</p> <!-- Resume o assunto da matéria. -->
-                    </a> <!-- Encerra o link do cartão. -->
-                </article> <!-- Encerra o cartão da segunda matéria. -->
-                <article class="card-noticia"> <!-- Inicia o cartão da matéria sobre Nascar Brasil. -->
-                    <a href="../noticias/noticias.html#nascar-brasil"> <!-- Abre a matéria correspondente na página de notícias. -->
-                        <img src="../imagens/carro de corrida.png" alt="Automobilismo em pista de corrida"> <!-- Exibe a imagem local como ilustração da categoria. -->
-                        <span class="categoria">Nascar Brasil</span> <!-- Identifica a categoria da matéria. -->
-                        <h3>Novas datas reveladas para o campeonato nacional</h3> <!-- Exibe o título da terceira matéria. -->
-                        <p>Confira o calendário e os circuitos confirmados para a temporada.</p> <!-- Resume o assunto da matéria. -->
-                    </a> <!-- Encerra o link do cartão. -->
-                </article> <!-- Encerra o cartão da terceira matéria. -->
-            </div> <!-- Encerra a grade de notícias recentes. -->
-        </section> <!-- Encerra a seção de últimas notícias. -->
-        <section class="sobre-resumo" aria-labelledby="sobre-titulo"> <!-- Apresenta um resumo institucional conforme o wireframe. -->
-            <div class="sobre-resumo-conteudo container"> <!-- Mantém o texto alinhado à largura do site. -->
-                <div> <!-- Agrupa título e texto institucional. -->
-                    <h2 id="sobre-titulo">Sobre a Autoqueens</h2> <!-- Nomeia a apresentação da marca. -->
-                    <p>Há mais de 20 anos cobrindo o automobilismo na América Latina, a Autoqueens se dedica a contar as histórias que acontecem dentro e fora das pistas.</p> <!-- Explica a proposta editorial da Autoqueens. -->
-                    <p>Nossa missão é trazer informação com velocidade, contexto e verdade técnica, conectando fãs e profissionais do esporte.</p> <!-- Complementa a apresentação com a missão editorial. -->
-                    <a href="../sobre/sobre.html">Conheça a Autoqueens</a> <!-- Direciona à página institucional completa. -->
-                </div> <!-- Encerra o bloco textual institucional. -->
-                <img src="../imagens/carro de corrida.png" alt="Carro de corrida passando pela pista"> <!-- Usa a imagem de corrida como apoio visual da seção. -->
-            </div> <!-- Encerra o conteúdo da seção institucional. -->
-        </section> <!-- Encerra a apresentação institucional. -->
-        <section class="parceiros container" aria-label="Parceiros oficiais"> <!-- Reserva uma seção para os parceiros exibidos no wireframe. -->
-            <h2>Nossos parceiros oficiais</h2> <!-- Apresenta o título da área de parceiros. -->
-            <div class="parceiros-lista"> <!-- Organiza os nomes dos parceiros em uma linha adaptável. -->
-                <span>Velocidade BR</span> <!-- Exibe o primeiro parceiro listado no wireframe. -->
-                <span>Grid Cast</span> <!-- Exibe o segundo parceiro listado no wireframe. -->
-                <span>Apex Racing</span> <!-- Exibe o terceiro parceiro listado no wireframe. -->
-                <span>Chicana Blog</span> <!-- Exibe o quarto parceiro listado no wireframe. -->
-            </div> <!-- Encerra a lista de parceiros. -->
-        </section> <!-- Encerra a seção de parceiros. -->
-    </main> <!-- Encerra o conteúdo principal da Home. -->
-    <footer class="rodape"> <!-- Cria o rodapé compartilhado da página. -->
-        <div class="rodape-conteudo"> <!-- Organiza marca e links institucionais em colunas. -->
-            <div class="rodape-marca"> <!-- Apresenta a marca e sua descrição. -->
-                <h2>AUTOQUEENS</h2> <!-- Exibe o nome da marca no rodapé. -->
-                <p>O principal hub de notícias, opiniões e análises sobre o automobilismo mundial e latino-americano.</p> <!-- Resume a atuação editorial do site. -->
-            </div> <!-- Encerra a área da marca. -->
-            <div class="rodape-coluna"> <!-- Lista categorias cobertas pelo site. -->
-                <h3>Categorias</h3> <!-- Identifica a coluna de categorias. -->
-                <ul><li>Fórmula 1</li><li>MotoGP</li><li>Nascar Brasil</li></ul> <!-- Exibe as principais categorias editoriais. -->
-            </div> <!-- Encerra a coluna de categorias. -->
-            <div class="rodape-coluna"> <!-- Lista atalhos institucionais. -->
-                <h3>Institucional</h3> <!-- Identifica a coluna institucional. -->
-                <ul><li><a href="../sobre/sobre.html">Sobre Nós</a></li><li>Parceiros</li><li><a href="../contatos/contatos.html">Contato</a></li></ul> <!-- Exibe links institucionais úteis. -->
-            </div> <!-- Encerra a coluna institucional. -->
-            <div class="rodape-coluna"> <!-- Exibe formas de contato com a equipe. -->
-                <h3>Contato</h3> <!-- Identifica a coluna de contato. -->
-                <ul><li>contato@autoqueens.com.br</li><li>@autoqueensoficial</li></ul> <!-- Exibe e-mail e perfil social da marca. -->
-            </div> <!-- Encerra a coluna de contato. -->
-        </div> <!-- Encerra as colunas do rodapé. -->
-        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.</div> <!-- Informa os direitos autorais do site. -->
-    </footer> <!-- Encerra o rodapé da página. -->
-</body> <!-- Encerra o conteúdo visível da página. -->
-</html> <!-- Encerra o documento HTML. -->
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Notícias, análises e histórias do automobilismo na Autoqueens.">
+    <link rel="stylesheet" href="../DisignSistem.css">
+    <link rel="stylesheet" href="home.css">
+    <title>Autoqueens | Home</title>
+</head>
+<body>
+    <nav aria-label="Navegação principal">
+        <div class="logo">
+            <img src="../imagens/Autoqueens_capacete_logo_fundo_amarelo.png" alt="logo">
+            <p class="titulo-branco"><b>AutoQueens</b></p>
+        </div>
+        <div class="titulo-nav">
+            <a class="titulo-amarelo" href="home.html" aria-current="page">Home</a>
+            <a class="titulo-branco" href="../noticias/noticias.html">Notícias</a>
+            <a class="titulo-branco" href="../ranking/ranking.html">Ranking</a>
+            <a class="titulo-branco" href="../sobre/sobre.html">Sobre</a>
+            <a class="titulo-branco" href="../contatos/contatos.html">Contato</a>
+        </div>
+        <a class="inscreva-se" href="../contatos/contatos.html">Inscreva-se</a>
+    </nav>
+    <main>
+        <section class="hero" aria-labelledby="hero-titulo">
+            <div class="hero-conteudo">
+                <h1 id="hero-titulo">Somos a <span>velocidade</span><br>somos <span>Autoqueens</span><br>seu site de <span>automobilismo</span></h1>
+                <a class="botao-destaque" href="../noticias/noticias.html">Ver notícias</a>
+            </div>
+        </section>
+        <section class="ultimas container" aria-labelledby="ultimas-titulo">
+            <div class="secao-cabecalho">
+                <h2 id="ultimas-titulo">Últimas notícias</h2>
+                <a href="../noticias/noticias.html">Ver todas</a>
+            </div>
+            <div class="cards-noticias">
+                <article class="card-noticia">
+                    <a href="../noticias/noticias.html#gp-sao-paulo">
+                        <img src="../imagens/formula-1.jpg" alt="Carro de Fórmula 1 em alta velocidade na pista">
+                        <span class="categoria">Fórmula 1</span>
+                        <h3>GP de São Paulo: as expectativas para a corrida e as surpresas mecânicas</h3>
+                        <p>Uma análise do que pode mudar o fim de semana de velocidade em Interlagos.</p>
+                    </a>
+                </article>
+                <article class="card-noticia">
+                    <a href="../noticias/noticias.html#motogp">
+                        <img src="../imagens/motogp.jpg" alt="Pilotos de MotoGP disputam posição na pista">
+                        <span class="categoria">MotoGP</span>
+                        <h3>Disputa pelo título mundial esquenta para as próximas etapas</h3>
+                        <p>Os pilotos chegam à reta decisiva com diferenças cada vez menores.</p>
+                    </a>
+                </article>
+                <article class="card-noticia">
+                    <a href="../noticias/noticias.html#nascar-brasil">
+                        <img src="../imagens/carro-turismo.jpg" alt="Carro de turismo azul e laranja em alta velocidade">
+                        <span class="categoria">Nascar Brasil</span>
+                        <h3>Novas datas reveladas para o campeonato nacional</h3>
+                        <p>Confira o calendário e os circuitos confirmados para a temporada.</p>
+                    </a>
+                </article>
+            </div>
+        </section>
+        <section class="sobre-resumo" aria-labelledby="sobre-titulo">
+            <div class="sobre-resumo-conteudo container">
+                <div>
+                    <h2 id="sobre-titulo">Sobre a Autoqueens</h2>
+                    <p>Há mais de 20 anos cobrindo o automobilismo na América Latina, a Autoqueens se dedica a contar as histórias que acontecem dentro e fora das pistas.</p>
+                    <p>Nossa missão é trazer informação com velocidade, contexto e verdade técnica, conectando fãs e profissionais do esporte.</p>
+                    <a href="../sobre/sobre.html">Conheça a Autoqueens</a>
+                </div>
+                <img src="../imagens/mecanicos-garagem.jpg" alt="Mecânicos trabalham em um carro de corrida na garagem">
+            </div>
+        </section>
+        <section class="parceiros container" aria-label="Parceiros oficiais">
+            <h2>Nossos parceiros oficiais</h2>
+            <div class="parceiros-lista">
+                <span>Velocidade BR</span>
+                <span>Grid Cast</span>
+                <span>Apex Racing</span>
+                <span>Chicana Blog</span>
+            </div>
+        </section>
+    </main>
+    <footer class="rodape">
+        <div class="rodape-conteudo">
+            <div class="rodape-marca">
+                <h2>AUTOQUEENS</h2>
+                <p>O principal hub de notícias, opiniões e análises sobre o automobilismo mundial e latino-americano.</p>
+            </div>
+            <div class="rodape-coluna">
+                <h3>Categorias</h3>
+                <ul><li>Fórmula 1</li><li>MotoGP</li><li>Nascar Brasil</li></ul>
+            </div>
+            <div class="rodape-coluna">
+                <h3>Institucional</h3>
+                <ul><li><a href="../sobre/sobre.html">Sobre Nós</a></li><li>Parceiros</li><li><a href="../contatos/contatos.html">Contato</a></li></ul>
+            </div>
+            <div class="rodape-coluna">
+                <h3>Contato</h3>
+                <ul><li>contato@autoqueens.com.br</li><li>@autoqueensoficial</li></ul>
+            </div>
+        </div>
+        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.</div>
+    </footer>
+</body>
+</html>
