@@ -1,0 +1,120 @@
+.sobre-hero {
+    padding: clamp(56px, 9vw, 112px) 0 72px;
+    color: #fff;
+    background: #111;
+    border-bottom: 5px solid var(--amarelo);
+}
+.sobre-hero .container {
+     max-width: 900px;
+    
+}
+#gg{
+    display: flex;
+    justify-content: space-between;
+}
+img{
+    width: 400px;
+    height: 300px;
+    border-radius: 2px;
+    margin: 5px;
+}
+
+.sobre-etiqueta {
+    margin: 0 0 12px;
+    color: #b58f1e;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: .16em;
+}
+
+.sobre-hero .sobre-etiqueta { color: var(--amarelo); }
+
+.sobre-hero h1 {
+    max-width: 780px;
+    margin: 0;
+    font-size: clamp(38px, 7vw, 76px);
+    line-height: 1.02;
+    letter-spacing: -.045em;
+}
+
+.sobre-hero .container > p:last-child {
+    max-width: 660px;
+    margin: 22px 0 0;
+    color: #d0d0d0;
+    font-size: clamp(16px, 2vw, 19px);
+    line-height: 1.65;
+}
+
+.sobre-conteudo { padding-top: 22px; padding-bottom: 72px; }
+
+.sobre-bloco {
+    display: grid;
+    grid-template-columns: 74px minmax(0, 760px);
+    gap: 20px;
+    padding: 42px 0;
+    border-bottom: 1px solid var(--borda);
+}
+
+.sobre-numero {
+    color: #b58f1e;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: .08em;
+}
+
+.sobre-bloco h2, .sobre-contato h2 {
+    margin: 0 0 12px;
+    color: var(--texto);
+    font-size: clamp(24px, 3.4vw, 36px);
+    line-height: 1.15;
+    letter-spacing: -.025em;
+}
+
+.sobre-bloco p:not(.sobre-etiqueta), .sobre-contato p:not(.sobre-etiqueta) {
+    max-width: 720px;
+    margin: 0;
+    color: #555;
+    font-size: 16px;
+    line-height: 1.75;
+}
+
+.sobre-link {
+    display: inline-block;
+    margin-top: 16px;
+    color: #6b5100;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 4px;
+}
+
+.sobre-link:hover { color: #111; }
+
+.sobre-contato {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 28px;
+    margin-top: 44px;
+    padding: clamp(24px, 5vw, 48px);
+    background: #f5f2e8;
+    border-left: 5px solid var(--amarelo);
+}
+
+.sobre-botao {
+    flex-shrink: 0;
+    padding: 14px 18px;
+    color: #111;
+    background: var(--amarelo);
+    font-size: 13px;
+    font-weight: 800;
+    text-decoration: none;
+}
+
+.sobre-botao:hover { background: #e4b92e; }
+
+@media (max-width: 700px) {
+    .sobre-hero { padding-bottom: 54px; }
+    .sobre-bloco { grid-template-columns: 38px minmax(0, 1fr); gap: 12px; padding: 32px 0; }
+    .sobre-contato { align-items: flex-start; flex-direction: column; }
+}
