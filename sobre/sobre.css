@@ -27,7 +27,7 @@ img{
     letter-spacing: .16em;
 }
 
-.sobre-hero .sobre-etiqueta { color: var(--amarelo); }
+.sobre-hero #sobre-etiqueta { color: var(--amarelo); }
 
 .sobre-hero h1 {
     max-width: 780px;
@@ -117,4 +117,23 @@ img{
     .sobre-hero { padding-bottom: 54px; }
     .sobre-bloco { grid-template-columns: 38px minmax(0, 1fr); gap: 12px; padding: 32px 0; }
     .sobre-contato { align-items: flex-start; flex-direction: column; }
+}
+body.modo-escuro{
+    background-color: #181818;
+    color: #f2f2f2;
+}
+body.modo-escuro .sobre-bloco p:not(#sobre-etiqueta),
+body.modo-escuro .sobre-contato p:not(#sobre-etiqueta){
+    color: #d0d0d0;
+}
+body.modo-escuro .sobre-contato{
+    background: #292929;
+}
+body.modo-escuro .sobre-bloco p:not(#sobre-etiqueta),
+body.modo-escuro .sobre-contato p:not(#sobre-etiqueta) {
+    color: #d0d0d0;
+}
+body.modo-escuro .sobre-bloco h2,
+body.modo-escuro .sobre-contato h2{
+    color :#e4b92e
 }

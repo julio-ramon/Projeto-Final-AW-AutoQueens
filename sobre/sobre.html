@@ -125,7 +125,19 @@
                 </ul>
             </div>
         </div>
-        <div class="rodape-direitos">© 2026 AutoQueens. Projeto escolar.</div>
+        <div class="rodape-direitos">© 2026 AutoQueens. Projeto escolar.
+            <button id="modo-tema" type="button" aria-pressed="false">ativar modo escuro</button>
+        </div>
     </footer>
 </body>
+<script>
+        const botaotema = document.getElementById("modo-tema");
+        botaotema.addEventListener("click" , () => {
+        const modoEscuroativo = document.body.classList.toggle("modo-escuro");
+        botaotema.textContent = modoEscuroativo
+             ? "ativar modo claro"
+             : "ativar modo escuro";
+        botaotema.setAttribute("aria-pressed" , modoEscuroativo);
+        })
+    </script>
 </html>
