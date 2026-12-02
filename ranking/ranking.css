@@ -60,3 +60,19 @@ img{
 @media (min-width: 900px) {
       
 }
+body.modo-escuro{
+    background-color: #181818;
+}
+body.modo-escuro .sobre-contato td{
+    color: #000000;
+}
+body.modo-escuro .sobre-contato th{
+    background: #f2c744;
+    color: #111;
+}
+body.modo-escuro{
+    background: #181818;
+}
+body.modo-escuro  h1{
+    color: #f5f5f5;
+}
