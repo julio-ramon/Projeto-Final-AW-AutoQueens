@@ -102,7 +102,20 @@
                 <ul><li>contato@autoqueens.com.br</li><li>@autoqueensoficial</li></ul>
             </div>
         </div>
-        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.</div>
+        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.
+            <button id="botão-tema" type="button" aria-pressed="false">Ativar modo noturno</button>
+        </div>
     </footer>
+    <script>
+      const botaotema = document.getElementById("botão-tema")
+      botaotema.addEventListener("click" , () =>{
+      const modoEscuroativo = document.body.classList.toggle("modo-escuro");
+      botaotema.textContent = modoEscuroativo
+      ? "ativar modo escuro"
+      : "ativar modo claro" ;
+      botaotema.setAttribute("aria-pressed" , modoEscuroativo)
+
+      })
+    </script>
 </body>
 </html>

@@ -91,3 +91,39 @@
     .sobre-resumo-conteudo { grid-template-columns: 1fr;  gap: 22px;  }
     .parceiros-lista { grid-template-columns: repeat(2, minmax(0, 1fr));  }
 }
+body.modo-escuro {
+    background-color: #181818;
+    color: #f3f4f5;
+}
+
+body.modo-escuro .ultimas {
+    background-color: #181818;
+}
+
+body.modo-escuro .secao-cabecalho a {
+    color: #f3f4f5;
+}
+
+body.modo-escuro .card-noticia {
+    background-color: #242424;
+    color: #f3f4f5;
+}
+
+body.modo-escuro .card-noticia p {
+    color: #555;
+}
+
+body.modo-escuro .sobre-resumo {
+    background-color: #222;
+}
+
+body.modo-escuro .sobre-resumo h2,
+body.modo-escuro .sobre-resumo a {
+    color: #ffda61;
+}
+body.modo-escuro .parceiros-lista span{
+    color: #f3f4f5;
+}
+body.modo-escuro .sobre-titulo p{
+    color: #f3f4f5;
+}
