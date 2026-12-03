@@ -255,3 +255,32 @@ a {
     gap: 25px;
   }
 }
+[aria-label="Categorias"]{
+  display: flex;
+  flex-direction: column;
+}
+[aria-label="Institucional"]{
+  display: flex;
+  flex-direction: column;
+}
+body.modo-escuro {
+  color: #f2f2f2;
+  background-color: #121212;
+}
+
+body.modo-escuro .intro,
+body.modo-escuro .cartao-contato {
+  color: #f2f2f2;
+  background-color: #1f1f1f;
+}
+
+body.modo-escuro .campo label {
+  color: #f2f2f2;
+}
+
+body.modo-escuro .campo input,
+body.modo-escuro .campo textarea {
+  color: #f2f2f2;
+  background-color: #1f1f1f;
+  border-color: #555;
+}
