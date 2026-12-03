@@ -4,52 +4,68 @@
   --amarelo: #f0c541;
   --branco: #ffffff;
 }
+
 * {
   box-sizing: border-box;
 }
+
 body {
   margin: 0;
   font-family: Arial, sans-serif;
   color: var(--preto);
   background-color: var(--branco);
 }
+
 a {
   color: inherit;
   text-decoration: none;
 }
+
 .container {
   max-width: 1100px;
   margin: 0 auto;
   padding: 0 20px;
 }
+
+
 .topo {
   background-color: var(--preto);
   border-bottom: 3px solid var(--amarelo);
+  position: sticky;
+  top: 0;
+  z-index: 10;
 }
+
 .topo__interno {
   max-width: 1100px;
   margin: 0 auto;
   padding: 15px 20px;
   display: flex;
-  justify-content: space-between; 
-  align-items: center;            
+  justify-content: space-between;
+  align-items: center;
 }
+
 .logo {
   color: var(--branco);
   font-size: 22px;
   font-weight: bold;
 }
+
 .menu a {
   color: var(--branco);
   margin: 0 12px;
 }
+
 .menu a:hover {
   color: var(--amarelo);
 }
+
 .menu a[aria-current="page"] {
   color: var(--amarelo);
   font-weight: bold;
 }
+
+
 .botao {
   background-color: var(--amarelo);
   color: var(--preto);
@@ -59,50 +75,59 @@ a {
   padding: 12px 24px;
   cursor: pointer;
 }
+
 .botao:hover {
   background-color: #d9ac24;
 }
+
 .botao--pequeno {
   padding: 8px 14px;
   font-size: 13px;
 }
+
 .botao--largo {
   width: 100%;
   font-size: 16px;
 }
+
+
 .intro {
   background-color: var(--cinza-escuro);
   color: var(--branco);
   padding: 50px 0;
 }
+
 .intro h1 {
   margin: 0 0 10px 0;
   font-size: 40px;
 }
+
 .intro p {
   margin: 0;
   color: #cccccc;
 }
+
+
 .conteudo {
   display: flex;
   gap: 40px;
   padding: 50px 20px 80px;
 }
+
 .formulario {
   flex: 2;
 }
-.cartao-contato {
-  flex: 1;
-  align-self: flex-start; /* não estica até o fim da página */
-}
+
 .campo {
   margin-bottom: 20px;
 }
+
 .campo label {
-  display: block; /* faz o texto ficar em cima do campo */
+  display: block;
   font-weight: bold;
   margin-bottom: 6px;
 }
+
 .campo input,
 .campo textarea {
   width: 100%;
@@ -113,26 +138,34 @@ a {
   padding: 12px;
   font-size: 16px;
 }
+
 .campo input:focus,
 .campo textarea:focus {
   outline: none;
   border-color: var(--amarelo);
 }
+
+
 .cartao-contato {
+  flex: 1;
+  align-self: flex-start;
   border: 1px solid #dddddd;
   border-top: 6px solid var(--amarelo);
   border-radius: 10px;
   padding: 25px;
 }
+
 .cartao-contato h2 {
   margin-top: 0;
   font-size: 20px;
 }
+
 .cartao-contato ul {
   list-style: none;
   margin: 0;
   padding: 0;
 }
+
 .cartao-contato li {
   display: flex;
   align-items: center;
@@ -143,69 +176,82 @@ a {
   display: block;
   color: #666666;
 }
+
 .icone {
   width: 40px;
   height: 40px;
   background-color: var(--preto);
   color: var(--amarelo);
-  border-radius: 50%;       
+  border-radius: 50%;
   display: flex;
-  justify-content: center;  
-  align-items: center;      
+  justify-content: center;
+  align-items: center;
   margin-right: 12px;
 }
+
+
 .rodape {
   background-color: var(--preto);
   color: var(--branco);
   border-top: 3px solid var(--amarelo);
   padding-top: 40px;
 }
+
 .rodape__grade {
   display: flex;
   justify-content: space-between;
 }
+
 .rodape__marca {
   max-width: 300px;
 }
+
 .rodape__marca strong {
   font-size: 22px;
 }
+
 .rodape__marca p,
 .rodape a {
   color: #999999;
   font-size: 14px;
 }
+
 .rodape h3 {
   color: var(--amarelo);
   font-size: 16px;
   margin-top: 0;
 }
+
 .rodape a {
   display: block;
   margin-bottom: 8px;
 }
+
 .rodape a:hover {
   color: var(--branco);
 }
+
 .rodape__base {
   margin-top: 30px;
-  padding-top: 20px;
-  padding-bottom: 20px;
+  padding: 20px;
   border-top: 1px solid #333333;
   color: #777777;
   font-size: 13px;
 }
+
+
 @media (max-width: 800px) {
   .conteudo {
     flex-direction: column;
   }
+
   .topo__interno {
     flex-wrap: wrap;
     gap: 10px;
   }
+
   .rodape__grade {
     flex-direction: column;
     gap: 25px;
   }
 }
-/* ignora isso é so pra dar commit
