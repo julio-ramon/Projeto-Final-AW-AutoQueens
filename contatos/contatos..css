@@ -255,3 +255,29 @@ a {
     gap: 25px;
   }
 }
+[aria-label="Categorias"]{
+  display: flex;
+  flex-direction: column;
+}
+[aria-label="Institucional"]{
+  display: flex;
+  flex-direction: column;
+}
+body.modo-escuro {
+  background: #000000;
+}
+body.modo-escuro label{
+  color: #dddddd;
+}
+body.modo-escuro h2{
+  color: #dddddd;
+}
+body.modo-escuro small{
+  color: #dddddd;
+}
+body.modo-escuro a{
+  color: #dddddd;
+}
+body.modo-escuro span{
+  background: #333333;
+}

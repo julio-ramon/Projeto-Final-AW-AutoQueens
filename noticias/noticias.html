@@ -38,8 +38,8 @@
                 <article class="noticia-destaque" id="formula-1">
                     <img src="../imagens/motor-competicao.jpg" alt="Equipe trabalhando no motor de um carro de competição">
                     <div class="noticia-destaque-texto">
-                        <span class="categoria">Fórmula 1</span>
-                        <h2>Revolução silenciosa: a corrida pelo novo regulamento de motores em 2026</h2>
+                        <span id="categoria">Fórmula 1</span>
+                        <h2 id="jojo">Revolução silenciosa: a corrida pelo novo regulamento de motores em 2026</h2>
                         <p>Equipes de engenharia correm contra o relógio nos laboratórios para otimizar a eficiência dos blocos de potência para o próximo ciclo de regras da FIA.</p>
                         <small>Por Camila Mendes · 15 de outubro, 2025</small>
                     </div>
@@ -94,13 +94,6 @@
                         </a>
                     </article>
                 </div>
-                <nav class="paginacao" aria-label="Paginação das notícias">
-                    <a href="#todas" aria-label="Página anterior">Anterior</a>
-                    <a class="pagina-ativa" href="#todas" aria-current="page">1</a>
-                    <a href="#todas">2</a>
-                    <a href="#todas">3</a>
-                    <a href="#todas" aria-label="Próxima página">Próximo</a>
-                </nav>
             </section>
             <aside class="mais-lidas" aria-labelledby="mais-lidas-titulo">
                 <h2 id="mais-lidas-titulo">Mais lidas</h2>
@@ -133,7 +126,19 @@
                 <ul><li>contato@autoqueens.com.br</li><li>@autoqueensoficial</li></ul>
             </div>
         </div>
-        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.</div>
+        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.
+         <button id="modo-tema">ativar modo escuro</button>
+        </div>
     </footer>
+    <script>
+        const botaotema = document.getElementById("modo-tema");
+        botaotema.addEventListener("click" , () => {
+        const modoEscuroativo = document.body.classList.toggle("modo-escuro");
+        botaotema.textContent = modoEscuroativo
+             ? "ativar modo claro"
+             : "ativar modo escuro";
+        botaotema.setAttribute("aria-pressed" , modoEscuroativo);
+        })
+    </script>
 </body>
 </html>
