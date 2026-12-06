@@ -190,56 +190,6 @@ a {
 }
 
 
-.rodape {
-  background-color: var(--preto);
-  color: var(--branco);
-  border-top: 3px solid var(--amarelo);
-  padding-top: 40px;
-}
-
-.rodape__grade {
-  display: flex;
-  justify-content: space-between;
-}
-
-.rodape__marca {
-  max-width: 300px;
-}
-
-.rodape__marca strong {
-  font-size: 22px;
-}
-
-.rodape__marca p,
-.rodape a {
-  color: #999999;
-  font-size: 14px;
-}
-
-.rodape h3 {
-  color: var(--amarelo);
-  font-size: 16px;
-  margin-top: 0;
-}
-
-.rodape a {
-  display: block;
-  margin-bottom: 8px;
-}
-
-.rodape a:hover {
-  color: var(--branco);
-}
-
-.rodape__base {
-  margin-top: 30px;
-  padding: 20px;
-  border-top: 1px solid #333333;
-  color: #777777;
-  font-size: 13px;
-}
-
-
 @media (max-width: 800px) {
   .conteudo {
     flex-direction: column;
@@ -250,18 +200,6 @@ a {
     gap: 10px;
   }
 
-  .rodape__grade {
-    flex-direction: column;
-    gap: 25px;
-  }
-}
-[aria-label="Categorias"]{
-  display: flex;
-  flex-direction: column;
-}
-[aria-label="Institucional"]{
-  display: flex;
-  flex-direction: column;
 }
 body.modo-escuro {
   color: #f2f2f2;

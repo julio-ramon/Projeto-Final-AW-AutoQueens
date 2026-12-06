@@ -1,13 +1,36 @@
 .pagina-inscricao { width: min(600px, calc(100% - 40px)); margin: 48px auto; }
-.intro-inscricao { padding: 28px; color: white; background: #1f1f1f; }
+.intro-inscricao { padding: 28px; color: #ddd; background: #1f1f1f; }
 .intro-inscricao h1 { margin: 0 0 8px; }
 .intro-inscricao p { margin: 0; }
 
-.formulario-inscricao { display: grid; gap: 10px; padding: 28px; border: 1px solid #ddd; }
+.formulario-inscricao { display: grid; gap: 10px; padding: 28px; border: 1px solid ; }
 .formulario-inscricao label { font-weight: bold; }
 .formulario-inscricao input { margin-bottom: 10px; padding: 12px; border: 1px solid #aaa; }
 .formulario-inscricao button { padding: 12px; border: 0; background: #f2c744; font-weight: bold; cursor: pointer; }
 
 @media (max-width: 600px) {
     .pagina-inscricao { margin: 28px auto; }
+}
+body.modo-escuro {
+    color: #f5f5f5;
+    background: #181818;
+}
+
+body.modo-escuro .intro-inscricao {
+    background: #242424;
+}
+
+body.modo-escuro .formulario-inscricao {
+    border-color: #444;
+    background: #242424;
+}
+
+body.modo-escuro .formulario-inscricao input {
+    color: #f5f5f5;
+    border-color: #666;
+    background: #181818;
+}
+
+body.modo-escuro .formulario-inscricao input::placeholder {
+    color: #aaa;
 }

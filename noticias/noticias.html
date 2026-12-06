@@ -39,7 +39,7 @@
                     <img src="../imagens/recortadas/motor-competicao.jpg" alt="Equipe trabalhando no motor de um carro de competição">
                     <div class="noticia-destaque-texto">
                         <span class="categoria">Fórmula 1</span>
-                        <h2>Revolução silenciosa: a corrida pelo novo regulamento de motores em 2026</h2>
+                        <h2 id="gg">Revolução silenciosa: a corrida pelo novo regulamento de motores em 2026</h2>
                         <p>Equipes de engenharia correm contra o relógio nos laboratórios para otimizar a eficiência dos blocos de potência para o próximo ciclo de regras da FIA.</p>
                         <small>Por Camila Mendes · 15 de outubro, 2025</small>
                     </div>
@@ -98,11 +98,11 @@
             <aside class="mais-lidas" aria-labelledby="mais-lidas-titulo">
                 <h2 id="mais-lidas-titulo">Mais lidas</h2>
                 <ol>
-                    <li><a href="#formula-1"><span>1</span><b>Verstappen rebate críticas sobre estilo agressivo em pista</b></a></li>
-                    <li><a href="#formula-1"><span>2</span><b>Acidente cinematográfico na larga da paralela corrido...</b></a></li>
-                    <li><a href="#motogp"><span>3</span><b>MotoGP: Ducati decide substituto oficial para o GP...</b></a></li>
-                    <li><a href="#formula-1"><span>4</span><b>Grid técnico: como funcionam as novas chicanes...</b></a></li>
-                    <li><a href="#nascar-brasil"><span>5</span><b>Análise detalhada: os salários revelados dos pilotos</b></a></li>
+                    <li><a href="#formula-1"><span></span><b>Verstappen rebate críticas sobre estilo agressivo em pista</b></a></li>
+                    <li><a href="#formula-1"><span></span><b>Acidente cinematográfico na larga da paralela corrido...</b></a></li>
+                    <li><a href="#motogp"><span></span><b>MotoGP: Ducati decide substituto oficial para o GP...</b></a></li>
+                    <li><a href="#formula-1"><span></span><b>Grid técnico: como funcionam as novas chicanes...</b></a></li>
+                    <li><a href="#nascar-brasil"><span></span><b>Análise detalhada: os salários revelados dos pilotos</b></a></li>
                 </ol>
             </aside>
         </div>
@@ -126,7 +126,19 @@
                 <ul><li>contato@autoqueens.com.br</li><li>@autoqueensoficial</li></ul>
             </div>
         </div>
-        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.</div>
+        <div class="rodape-direitos">© 2026 Autoqueens. Todos os direitos reservados.
+            <button id="modo-tema" type="button" aria-pressed="false">ativar modo escuro</button>
+        </div>
     </footer>
+    <script>
+        const botaotema = document.getElementById("modo-tema");
+        botaotema.addEventListener("click" , () => {
+        const modoEscuroativo = document.body.classList.toggle("modo-escuro");
+        botaotema.textContent = modoEscuroativo
+             ? "ativar modo claro"
+             : "ativar modo escuro";
+        botaotema.setAttribute("aria-pressed" , modoEscuroativo);
+        })
+    </script>
 </body>
 </html>

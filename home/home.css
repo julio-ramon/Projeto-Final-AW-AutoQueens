@@ -40,3 +40,18 @@ body.modo-escuro .sobre-resumo, body.modo-escuro .card-noticia { color: white; b
     .cards-noticias, .parceiros-lista, .sobre-resumo-conteudo { grid-template-columns: 1fr; }
     .hero { min-height: 300px; }
 }
+.parceiros-container h2 {
+    text-align: center;
+}
+.parceiros-lista span{
+    border: dashed;
+    color: #242424;
+}
+body.modo-escuro .parceiros-lista span{
+    border-color: #ddd;
+    color: #ddd;
+}
+body.modo-escuro .secao-cabecalho > a,
+body.modo-escuro .sobre-resumo-conteudo a {
+    color: #ddd;
+}
