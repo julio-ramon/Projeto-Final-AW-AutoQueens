@@ -4,7 +4,7 @@
     align-items: center;
     padding: 40px 8%;
     color: white;
-    background: #152b34 url('../imagens/recortadas/carro de corrida.png') center / cover no-repeat;
+    background: #152b34 url('../imagens/carro de corrida.png') center / 100% auto no-repeat;
 }
 
 .hero h1 { max-width: 650px; }
