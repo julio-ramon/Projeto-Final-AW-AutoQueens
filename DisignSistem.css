@@ -1,88 +1,62 @@
-/* Define cores e medidas reutilizadas pelo site. */
 :root {
-    --amarelo: #f2c744; /* Define o amarelo de destaque da marca. */
-    --preto: #050505; /* Define o fundo escuro da navegação e do rodapé. */
-    --texto: #171717; /* Define a cor principal dos textos. */
-    --cinza: #6b6b6b; /* Define a cor auxiliar de textos secundários. */
-    --borda: #e5e5e5; /* Define a cor padrão das divisórias. */
-    --largura-conteudo: 1180px; /* Limita a largura de leitura em telas grandes. */
+    --amarelo: #f2c744;
+    --preto: #050505;
+    --texto: #171717;
+    --cinza: #6b6b6b;
+    --borda: #e5e5e5;
+    --largura-conteudo: 1180px;
 }
 
-/* Aplica o cálculo previsível de dimensões a todos os elementos. */
-* { box-sizing: border-box; /* Inclui bordas e espaçamentos nas dimensões declaradas. */ }
+* { box-sizing: border-box; }
 
-/* Define a base visual compartilhada de todas as páginas. */
-body { margin: 0; /* Remove a margem padrão do navegador. */ padding: 0; /* Remove o preenchimento padrão do navegador. */ min-height: 100vh; /* Faz o documento ocupar pelo menos a altura da tela. */ display: flex; /* Permite organizar o rodapé no fim da página. */ flex-direction: column; /* Empilha navegação, conteúdo e rodapé verticalmente. */ color: var(--texto); /* Aplica a cor padrão de texto. */ background: #fff; /* Mantém o fundo principal branco. */ font-family: Arial, Helvetica, sans-serif; /* Usa uma família de fontes disponível em vários sistemas. */ }
+body { margin: 0; padding: 0; min-height: 100vh; display: flex; flex-direction: column; color: var(--texto); background: #fff; font-family: Arial, Helvetica, sans-serif; }
 
-/* Mantém a barra de navegação visível no topo da página. */
-nav { position: sticky; /* Mantém a barra acompanhando a rolagem. */ top: 0; /* Encosta a barra no topo da janela. */ z-index: 10; /* Coloca a barra acima do conteúdo. */ display: flex; /* Organiza marca, links e botão em linha. */ align-items: center; /* Alinha os itens pelo centro vertical. */ justify-content: space-between; /* Distribui os grupos ao longo da barra. */ gap: 20px; /* Reserva espaço entre os grupos. */ min-height: 54px; /* Define uma altura confortável para a barra. */ padding: 7px max(20px, calc((100% - var(--largura-conteudo)) / 2)); /* Centraliza o conteúdo e mantém respiro nas bordas. */ background: var(--preto); /* Aplica o fundo preto da identidade visual. */ }
+nav { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 54px; padding: 7px max(20px, calc((100% - var(--largura-conteudo)) / 2)); background: var(--preto); }
 
-/* Alinha o símbolo e o nome da marca. */
-.logo { display: flex; /* Coloca símbolo e nome lado a lado. */ align-items: center; /* Centraliza o símbolo e o nome verticalmente. */ gap: 8px; /* Cria um espaço entre símbolo e nome. */ flex-shrink: 0; /* Evita que a marca seja comprimida. */ }
+.logo { display: flex; align-items: center; gap: 8px; flex-shrink: 0; }
 
-/* Ajusta o tamanho do arquivo de logo na barra. */
-.logo img { display: block; /* Remove o espaço de linha abaixo da imagem. */ width: 34px; /* Define a largura do símbolo. */ height: 30px; /* Define a altura do símbolo. */ object-fit: contain; /* Preserva a proporção original do logo. */ }
+.logo img { display: block; width: 34px; height: 30px; object-fit: contain; }
 
-/* Define o estilo comum dos links da navegação. */
-.titulo-nav { display: flex; /* Coloca os links lado a lado. */ align-items: center; /* Centraliza os links verticalmente. */ justify-content: center; /* Centraliza o conjunto de links. */ gap: clamp(12px, 2vw, 28px); /* Ajusta o espaço dos links conforme a tela. */ }
+.titulo-nav { display: flex; align-items: center; justify-content: center; gap: clamp(12px, 2vw, 28px); }
 
-/* Remove o sublinhado e mantém os links em destaque legível. */
-.titulo-nav a { text-decoration: none; /* Remove o sublinhado padrão dos links. */ font-size: 14px; /* Define o tamanho dos links do menu. */ transition: color .2s ease; /* Suaviza a mudança de cor ao passar o mouse. */ }
+.titulo-nav a { text-decoration: none; font-size: 14px; transition: color .2s ease; }
 
-/* Aplica realce visual quando o usuário aponta para um link. */
-.titulo-nav a:hover { color: var(--amarelo); /* Destaca o link sob o ponteiro. */ }
+.titulo-nav a:hover { color: var(--amarelo); }
 
-/* Define a cor branca reutilizada pela marca e pelos links. */
-.titulo-branco { margin: 0; /* Remove a margem padrão de parágrafos de marca. */ color: #fff; /* Aplica texto branco sobre a barra escura. */ font-size: 14px; /* Mantém o nome da marca proporcional à navegação. */ }
+.titulo-branco { margin: 0; color: #fff; font-size: 14px; }
 
-/* Define a cor de destaque dos links ativos. */
-.titulo-amarelo { color: var(--amarelo); /* Destaca a página atualmente aberta. */ font-weight: 700; /* Reforça o link ativo. */ font-size: 14px; /* Mantém o mesmo tamanho dos outros links. */ }
+.titulo-amarelo { color: var(--amarelo); font-weight: 700; font-size: 14px; }
 
-/* Estiliza o botão de inscrição compartilhado. */
-.inscreva-se { display: inline-block; /* Permite aplicar preenchimento ao botão. */ padding: 8px 13px; /* Cria área confortável para clique. */ border: 0; /* Remove bordas padrão. */ border-radius: 3px; /* Suaviza levemente os cantos. */ color: #111; /* Mantém o texto escuro sobre amarelo. */ background: var(--amarelo); /* Destaca o botão com a cor da marca. */ font-size: 11px; /* Define tamanho compacto para o texto. */ font-weight: 700; /* Destaca a ação. */ text-decoration: none; /* Remove sublinhado se usado como link. */ text-transform: uppercase; /* Exibe o rótulo em letras maiúsculas. */ white-space: nowrap; /* Evita quebra do texto em duas linhas. */ }
+.inscreva-se { display: inline-block; padding: 8px 13px; border: 0; border-radius: 3px; color: #111; background: var(--amarelo); font-size: 11px; font-weight: 700; text-decoration: none; text-transform: uppercase; white-space: nowrap; }
 
-/* Faz o conteúdo principal crescer e empurrar o rodapé para baixo. */
-main { flex: 1; /* Ocupa o espaço livre entre a navegação e o rodapé. */ }
+main { flex: 1; }
 
-/* Centraliza áreas de conteúdo com largura máxima. */
-.container { width: min(var(--largura-conteudo), calc(100% - 48px)); /* Limita a largura e preserva margens laterais. */ margin-inline: auto; /* Centraliza o conteúdo horizontalmente. */ }
+.container { width: min(var(--largura-conteudo), calc(100% - 48px)); margin-inline: auto; }
 
-/* Estiliza o rodapé escuro compartilhado. */
-.rodape { margin-top: auto; /* Mantém o rodapé no fim quando há pouco conteúdo. */ padding: 42px max(24px, calc((100% - var(--largura-conteudo)) / 2)) 20px; /* Alinha o rodapé ao conteúdo da página. */ color: #929292; /* Usa cinza nos textos auxiliares do rodapé. */ background: var(--preto); /* Aplica fundo preto. */ }
+.rodape { margin-top: auto; padding: 42px max(24px, calc((100% - var(--largura-conteudo)) / 2)) 20px; color: #929292; background: var(--preto); }
 
-/* Distribui marca e colunas do rodapé. */
-.rodape-conteudo { display: grid; /* Organiza as áreas em colunas responsivas. */ grid-template-columns: minmax(220px, 2fr) repeat(3, minmax(110px, 1fr)); /* Dá mais espaço à descrição da marca. */ gap: 32px; /* Separa visualmente as colunas. */ padding-bottom: 28px; /* Reserva espaço antes da linha de direitos. */ }
+.rodape-conteudo { display: grid; grid-template-columns: minmax(220px, 2fr) repeat(3, minmax(110px, 1fr)); gap: 32px; padding-bottom: 28px; }
 
-/* Formata o título do bloco de marca no rodapé. */
-.rodape-marca h2 { margin: 0 0 10px; /* Separa o título de sua descrição. */ color: #fff; /* Destaca o nome da marca. */ font-size: 18px; /* Define a escala do título. */ }
+.rodape-marca h2 { margin: 0 0 10px; color: #fff; font-size: 18px; }
 
-/* Limita a largura e melhora leitura da descrição da marca. */
-.rodape-marca p { max-width: 300px; /* Evita linhas longas demais. */ margin: 0; /* Remove margens padrão. */ font-size: 12px; /* Mantém o texto auxiliar discreto. */ line-height: 1.6; /* Aumenta o espaço entre linhas. */ }
+.rodape-marca p { max-width: 300px; margin: 0; font-size: 12px; line-height: 1.6; }
 
-/* Formata os títulos das colunas do rodapé. */
-.rodape-coluna h3 { margin: 0 0 12px; /* Separa o título dos links. */ color: #fff; /* Destaca os títulos das colunas. */ font-size: 11px; /* Mantém os títulos compactos. */ text-transform: uppercase; /* Padroniza os títulos em caixa alta. */ }
+.rodape-coluna h3 { margin: 0 0 12px; color: #fff; font-size: 11px; text-transform: uppercase; }
 
-/* Remove marcadores e recuos das listas do rodapé. */
-.rodape-coluna ul { margin: 0; /* Remove a margem padrão da lista. */ padding: 0; /* Remove o recuo padrão da lista. */ list-style: none; /* Remove os marcadores. */ }
+.rodape-coluna ul { margin: 0; padding: 0; list-style: none; }
 
-/* Define o espaçamento e tamanho dos itens do rodapé. */
-.rodape-coluna li { margin-top: 7px; /* Separa os itens verticalmente. */ font-size: 11px; /* Mantém os itens em escala auxiliar. */ line-height: 1.4; /* Melhora a leitura em itens longos. */ }
+.rodape-coluna li { margin-top: 7px; font-size: 11px; line-height: 1.4; }
 
-/* Mantém os links do rodapé na paleta escura do componente. */
-.rodape-coluna a { color: inherit; /* Usa o cinza dos demais itens do rodapé. */ text-decoration: none; /* Remove o sublinhado padrão dos links. */ }
+.rodape-coluna a { color: inherit; text-decoration: none; }
 
-/* Destaca links do rodapé durante a interação. */
-.rodape-coluna a:hover { color: var(--amarelo); /* Usa o amarelo da marca como realce. */ }
+.rodape-coluna a:hover { color: var(--amarelo); }
 
-/* Alinha ícone e nome de usuário do Instagram. */
-.rodape-instagram { display: inline-flex; /* Mantém o ícone e o texto na mesma linha. */ align-items: center; /* Alinha ícone e texto verticalmente. */ gap: 6px; /* Separa o ícone do texto. */ }
+.rodape-instagram { display: inline-flex; align-items: center; gap: 6px; }
 
-/* Cria a divisória dos direitos autorais. */
-.rodape-direitos { border-top: 1px solid #333; /* Separa os direitos do restante do rodapé. */ padding-top: 18px; /* Afasta o texto da linha divisória. */ font-size: 10px; /* Mantém os direitos discretos. */ }
+.rodape-direitos { border-top: 1px solid #333; padding-top: 18px; font-size: 10px; }
 
-/* Ajusta componentes compartilhados para telas estreitas. */
-@media (max-width: 700px) { /* Aplica os ajustes quando a tela fica estreita. */
-    nav { flex-wrap: wrap; /* Permite que os grupos da navegação ocupem mais de uma linha. */ justify-content: center; /* Centraliza os grupos quando a linha quebra. */ padding-inline: 16px; /* Reduz as margens da barra em telas pequenas. */ }
-    .titulo-nav { order: 3; /* Coloca os links depois da marca e do botão. */ width: 100%; /* Faz a navegação usar uma linha própria. */ flex-wrap: wrap; /* Permite quebrar links em telas muito estreitas. */ padding-bottom: 5px; /* Deixa espaço abaixo dos links. */ }
-    .rodape-conteudo { grid-template-columns: repeat(2, minmax(0, 1fr)); /* Usa duas colunas no rodapé mobile. */ gap: 26px 18px; /* Mantém espaços proporcionais entre as colunas. */ }
+@media (max-width: 700px) {
+    nav { flex-wrap: wrap; justify-content: center; padding-inline: 16px; }
+    .titulo-nav { order: 3; width: 100%; flex-wrap: wrap; padding-bottom: 5px; }
+    .rodape-conteudo { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px 18px; }
 }
