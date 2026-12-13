@@ -24,13 +24,13 @@
         <a class="inscreva-se" href="../inscreva-se/inscreva-se.html">Inscreva-se</a>
     </nav>
     <main>
-        <div class="hero">
+        <section class="hero" aria-labelledby="hero-titulo">
             <div class="hero-conteudo">
                 <h1 id="hero-titulo">Somos a <span>velocidade</span><br>somos <span>Autoqueens</span><br>seu site de <span>automobilismo</span></h1>
                 <a class="botao-destaque" href="../noticias/noticias.html">Ver notícias</a>
             </div>
-        </div>
-        <div class="ultimas-container container">
+        </section>
+        <section class="ultimas-container container" aria-labelledby="ultimas-titulo">
             <div class="secao-cabecalho">
                 <h2 id="ultimas-titulo">Últimas notícias</h2>
                 <a href="../noticias/noticias.html">Ver todas</a>
@@ -61,8 +61,8 @@
                     </a>
                 </article>
             </div>
-        </div>
-        <div class="sobre-resumo">
+        </section>
+        <section class="sobre-resumo" aria-labelledby="sobre-titulo">
             <div class="sobre-resumo-conteudo container">
                 <div>
                     <h2 id="sobre-titulo">Sobre a Autoqueens</h2>
@@ -72,16 +72,16 @@
                 </div>
                 <img src="../imagens/recortadas/mecanicos-garagem.jpg" alt="Mecânicos trabalham em um carro de corrida na garagem">
             </div>
-        </div>
-        <div class="parceiros-container container">
-            <h2>Nossos parceiros oficiais</h2>
+        </section>
+        <section class="parceiros-container container" aria-labelledby="parceiros-titulo">
+            <h2 id="parceiros-titulo">Nossos parceiros oficiais</h2>
             <div class="parceiros-lista">
                 <span>Velocidade BR</span>
                 <span>Grid Cast</span>
                 <span>Apex Racing</span>
                 <span>Chicana Blog</span>
             </div>
-        </div>
+        </section>
     </main>
     <footer class="rodape">
         <div class="rodape-conteudo">
@@ -106,6 +106,7 @@
             <button id="botão-tema" type="button" aria-pressed="false">Ativar modo noturno</button>
         </div>
     </footer>
+    
     <script>
       const botaotema = document.getElementById("botão-tema")
       botaotema.addEventListener("click" , () =>{
